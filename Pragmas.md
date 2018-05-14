@@ -4,6 +4,7 @@ Pragmas apply on the associated scope to which the comment belongs to.
 
 ### Syntax
 Pragmas are declared within square brackets inside a comment. Each pragma contains keywords. Keywords are separated by spaces and pragmas are separated by commas.
+
 `#[sort all, unindent all]`
 
 ### Sort
